@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "906420872189",
+    "project_id": "lena-ouargla",
+    "storage_bucket": "lena-ouargla.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906420872189:android:92e6a6e6f847d9f8ed6f94",
+        "android_client_info": {
+          "package_name": "com.example.lena_ouargla"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "906420872189-trabf8fl4tl8mpkpsgrbvaekps27sttn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByPr8srjWV2dLpZl9f8fuszMN8bgz2tgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "906420872189-trabf8fl4tl8mpkpsgrbvaekps27sttn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
